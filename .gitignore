@@ -1,0 +1,7 @@
+# KiCad user state, backups and generated output
+*.kicad_prl
+*.lck
+*-backups/
+.history/
+fp-info-cache
+checks/
